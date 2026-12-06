@@ -1,5 +1,7 @@
 # Agent Skills
 
+![PunkMage painting at an A-frame easel that forms the A in Agent Skills](assets/agent-skills.png)
+
 Reusable skills for AI agents.
 
 ## Persistent Narrative Environment
